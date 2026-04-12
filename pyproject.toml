@@ -1,0 +1,14 @@
+[project]
+name = "streamlit-app"
+version = "0.0.1"
+description = "Local Streamlit app with SQL Server"
+requires-python = ">=3.11"
+dependencies = [
+    "streamlit",
+    "pandas",
+    "networkx",
+    "pyodbc"
+]
+
+[tool.uv]
+constraint-dependencies = ["numba>=0.56.0"]
